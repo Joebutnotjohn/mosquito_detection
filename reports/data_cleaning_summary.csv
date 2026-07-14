@@ -1,0 +1,8 @@
+﻿metric,value
+raw_total_rows,9295
+clean_total_rows,8695
+dropped_total_rows,600
+clean_background_rows,1900
+clean_mosquito_rows,6795
+clean_unique_groups,3237
+clean_unique_original_names,3237

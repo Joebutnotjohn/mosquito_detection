@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm
+.idea/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Conda and virtual environments
+mosquito310/
+venv/
+.venv/
+env/
+.env/
+
+# Large raw audio dataset
+data/raw/audio/
+*.zip
+*.rar
+*.7z
+
+# Trained model files
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

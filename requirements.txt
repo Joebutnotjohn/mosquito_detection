@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+librosa==0.10.2
+soundfile
+tqdm
+joblib
+torch==2.11.0
+torchaudio==2.11.0
+jupyter
+notebook
+ipykernel
